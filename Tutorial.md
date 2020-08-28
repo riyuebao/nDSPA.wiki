@@ -34,7 +34,7 @@ The test data files were simulated from DSP samples that we collected in the lab
 
 ## Quick start
 
-* a quick start video is available here: 
+* a quick start video is available here: https://bit.ly/3jpQh3e
 
 * step-by-step instructions:
 

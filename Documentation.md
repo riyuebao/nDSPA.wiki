@@ -1,4 +1,4 @@
-## *under construction* (if I can figure out how to display images here.....) 
+## *under construction* 
 
 
 ## Help
